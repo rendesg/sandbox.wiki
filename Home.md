@@ -1,6 +1,6 @@
 Welcome to the sandbox wiki!
 
-# Building an Open Source ESB with Apache Camel
+# Building an Open Source ESB - Part I.
 
 ## Introduction
 
@@ -28,7 +28,11 @@ http://jbossesb.jboss.org/
 
 JBoss ESB is a free, open source and once quite popular complete ESB solution with additional services, built upon (not surprisingly) JBoss AS. Since it has been abandoned in 2013, I didn't consider this as a viable option.
 
-### JBoss Fuse
+### SwitchYard
+
+http://switchyard.jboss.org/
+
+In the JBossSOA Platform 6, JBoss ESB has been replaced by SwitchYard, which is a lightweight "service delivery" framework. It is basically built upon Apache Camel, joining Java EE, BPM, rules, orchestration, and routing into one runtime. The project is still active and has a moderately active community.
 
 
 
