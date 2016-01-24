@@ -34,5 +34,9 @@ http://switchyard.jboss.org/
 
 In the JBossSOA Platform 6, JBoss ESB has been replaced by SwitchYard, which is a lightweight "service delivery" framework. It is basically built upon Apache Camel, joining Java EE, BPM, rules, orchestration, and routing into one runtime. The project is still active and has a moderately active community.
 
+### JBoss Fuse
 
+http://www.jboss.org/products/fuse/overview/
+
+Yes,Fuse is a third JBoss-related ESB product. It is based on de facto integration standards (Apache Camel, Apache CXF, Apache ActiveMQ) and adds some additional features like OSGi support (with Apache Karaf) and monitoring (based on hawtio). Although it is open-source, in order to use it in production you should aquire a Red Hat subscription, and similarly to other JBoss products, it's quite a complex bundle with a lot of setup, configuration and pain.
 
