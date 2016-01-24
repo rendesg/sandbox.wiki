@@ -23,6 +23,8 @@ First of all I had to decide, on which (open source) framework/tool should I bui
 Here we should clarify, that ESB is quite a broad-range term which could mean a small integration library as well as a StarDestroyer class integration suite as well. I think this article covers these differences and further points to consider quite well:
 http://www.infoq.com/articles/ESB-Integration 
 
+Below you can find what I have learned from the available ESB options. Of course these are not based on first-hand experiences, so please feel free to correct these descriptions in any way.
+
 ### JBoss ESB
 
 http://jbossesb.jboss.org/
