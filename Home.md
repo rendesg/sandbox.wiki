@@ -38,5 +38,10 @@ In the JBossSOA Platform 6, JBoss ESB has been replaced by SwitchYard, which is 
 
 http://www.jboss.org/products/fuse/overview/
 
-Yes,Fuse is a third JBoss-related ESB product. It is based on de facto integration standards (Apache Camel, Apache CXF, Apache ActiveMQ) and adds some additional features like OSGi support (with Apache Karaf) and monitoring (based on hawtio). Although it is open-source, in order to use it in production you should aquire a Red Hat subscription, and similarly to other JBoss products, it's quite a complex bundle with a lot of setup, configuration and pain.
+Yes,Fuse is a third JBoss-related ESB product. It is based on de facto integration standards (Apache Camel, Apache CXF, Apache ActiveMQ) and adds some additional features like OSGi support (with Apache Karaf) and monitoring (based on hawtio). Although it is open-source, in order to use it in production you should aquire a Red Hat subscription (see http://www.jboss.org/products/fuse/download/), and similarly to other JBoss products, it's quite a complex bundle with a lot of setup, configuration and pain. JBoss Fuse is still and active project and has a good community though.
 
+### Mule ESB
+
+https://www.mulesoft.com/platform/soa/mule-esb-open-source-esb
+
+Mule is one of the first open source, lightweight ESB solution. It is quite popular, however it lacks options for extension / integration with other libraries, it's open source version is quite restrictive and the community is small as well. 
