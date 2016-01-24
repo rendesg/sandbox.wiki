@@ -1,6 +1,6 @@
 Welcome to the sandbox wiki!
 
-# Building an Open Source ESB - Part I.
+# Building an ESB with Open Source tools - Part I.
 
 ## Introduction
 
@@ -10,6 +10,7 @@ One of my recent projects was to create an ESB solution with the following requi
 - it should be traceable and monitorable
 - it should built upon a JavaEE platform (Java8) and on WildFly application server (these was mandatory for our client so that's about it)
 - it should support automatic tests
+- it should have an active, future-proof technology with active community
 - the ESB would mostly handle synchronous/asynchronous request-response patterns
 - the ESB should support WebService and file transport
 - the ESB should be highly customizeable (see a bit later)   
@@ -54,3 +55,21 @@ Mule is one of the first open source, lightweight ESB solution. It is quite popu
 http://projects.spring.io/spring-integration/
 
 Pivotal has also come up with an own project to cover the support Enterprise Integration Platform. It works well with other Spring applications. Unfortunately here you don't have a Domain Specific Language (DSL), which means here we cannot tackle the problems on the right abstraction level, we have to deal with channels and pipes directly (https://dzone.com/articles/light-weight-open-source). As a consequense, it doesn't really provides a good practices for testing routes specifically. 
+
+### Apache Camel 
+
+http://camel.apache.org/index.html
+
+Apache Camel is not a complete ESB solution, but lightweight yet comprehensive integration library. Since it is a library, you can apply it in a small standalone application as well as in a full-blown JavaEE system as well. It is a de-facto standard library in the java-based ESB world, since many Integration Suites and complex ESB solution are based on Camel. No surprise, that it has the most plugins and connectors available, its community is the most active one, and according to many reviews, it can tackle most integration use-case easily.
+
+### Apache Synapse
+
+http://synapse.apache.org/
+
+Apache has its own ESB solution, called Synapse. It claim to be a lightweight ESB, but according to professionals, this is rather a mediation engine for Axis2. Unfortunately it has been abandoned after version 2.1 in 2012, so this couldn't be an option for us.
+
+### Apache ServiceMix
+
+http://servicemix.apache.org/
+
+ServiceMix is a complete Integration Suite which 
