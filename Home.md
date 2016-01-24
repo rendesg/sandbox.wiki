@@ -72,4 +72,12 @@ Apache has its own ESB solution, called Synapse. It claim to be a lightweight ES
 
 http://servicemix.apache.org/
 
-ServiceMix is a complete Integration Suite which 
+ServiceMix is a complete Integration container which includes
+ - Apache Camel (mediation & routing)
+ - Apache CXF (web services)
+ - Apache Karaf (OSGi support)
+ - Apache MQ (reliable messaging)
+
+This solution is still under active development and has quite a good community, but it lacks commercial support (once it was Fuse ESB) and tooling.
+
+### Summary 
