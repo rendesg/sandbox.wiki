@@ -80,4 +80,10 @@ ServiceMix is a complete Integration container which includes
 
 This solution is still under active development and has quite a good community, but it lacks commercial support (once it was Fuse ESB) and tooling.
 
-### Summary 
+### Summary
+
+Here I have summarized a table about the available ESB frameworks and libraries, as of XXX
+
+| Name | Type | URL | Based on | Latest version | Commercial / Free | Community |
+|--|--|--|--|--|--|--|
+| JBoss ESB | ESB | http://jbossesb.jboss.org/ | JBoss AS | 4.12 (2013.03.25) | Free | none |
