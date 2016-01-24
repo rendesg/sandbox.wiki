@@ -9,6 +9,7 @@ One of my recent projects was to create an ESB solution with the following requi
 - it should provide high-availability and be transactional
 - it should be traceable and monitorable
 - it should built upon a JavaEE platform (Java8) and on WildFly application server (these was mandatory for our client so that's about it)
+- it should support automatic tests
 - the ESB would mostly handle synchronous/asynchronous request-response patterns
 - the ESB should support WebService and file transport
 - the ESB should be highly customizeable (see a bit later)   
@@ -44,4 +45,10 @@ Yes,Fuse is a third JBoss-related ESB product. It is based on de facto integrati
 
 https://www.mulesoft.com/platform/soa/mule-esb-open-source-esb
 
-Mule is one of the first open source, lightweight ESB solution. It is quite popular, however it lacks options for extension / integration with other libraries, it's open source version is quite restrictive and the community is small as well. 
+Mule is one of the first open source, lightweight ESB solution. It is quite popular, however it lacks options for extension / integration with other libraries, it's open source version is quite restrictive (e.g. monitoring requires enterprise features) and the community is small as well. 
+
+### Spring Integration
+
+http://projects.spring.io/spring-integration/
+
+Pivotal has also come up with an own project to cover the support Enterprise Integration Platform. It works well with other Spring applications. Unfortunately here you don't have a Domain Specific Language (DSL), which means here we cannot tackle the problems on the right abstraction level, we have to deal with channels and pipes directly (https://dzone.com/articles/light-weight-open-source). As a consequense, it doesn't really provides a good practices for testing routes specifically. 
