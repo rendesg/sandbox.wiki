@@ -17,11 +17,18 @@ Well, that's a lot to consider.
 
 ## Research
 
-First of all I had to decide, on which (open source) framework should I build an entire, easily customizeable ESB solution? Let's see, what kind of options we have here.
+First of all I had to decide, on which (open source) framework/tool should I build an entire, easily customizeable ESB solution? Let's see, what kind of options we have here.
+
+Here we should clarify, that ESB is quite a broad-range term which could mean a small integration library as well as a StarDestroyer class integration suite as well. I think this article covers these differences and further points to consider quite well:
+http://www.infoq.com/articles/ESB-Integration 
 
 ### JBoss ESB
 
-JBoss ESB is a free, open source and once quite popular ESB Solution with additional services, built upon (not surprisingly) JBoss AS. Since it has been abandoned, I didn't consider this as a viable option.
-
 http://jbossesb.jboss.org/
+
+JBoss ESB is a free, open source and once quite popular complete ESB solution with additional services, built upon (not surprisingly) JBoss AS. Since it has been abandoned in 2013, I didn't consider this as a viable option.
+
+### JBoss Fuse
+
+
 
