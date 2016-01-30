@@ -4,7 +4,7 @@ Welcome to the sandbox wiki!
 
 ## Introduction
 
-One of my recent projects was to create an ESB solution with the following requirements:
+One of our recent projects was to create an ESB solution with the following requirements:
 - it should use open source tools and libraries
 - it should provide high-availability and be transactional
 - it should be traceable and monitorable
@@ -17,12 +17,16 @@ One of my recent projects was to create an ESB solution with the following requi
 
 Well, that's a lot to consider. 
 
+## Definitions
+
+First things first: we should clarify, that ESB is quite a broad-range term which could mean a small integration library as well as a StarDestroyer-class Integration Platform as well. 
+
+I think this article covers these differences and further points to consider quite well:
+http://www.infoq.com/articles/ESB-Integration 
+
 ## Research
 
 First of all I had to decide, on which (open source) framework/tool should I build an entire, easily customizeable ESB solution? Let's see, what kind of options we have here.
-
-Here we should clarify, that ESB is quite a broad-range term which could mean a small integration library as well as a StarDestroyer class integration platform as well. I think this article covers these differences and further points to consider quite well:
-http://www.infoq.com/articles/ESB-Integration 
 
 Below you can find what I have learned from the available ESB options. Of course these are not based on first-hand experiences, so please feel free to correct these descriptions in any way.
 
@@ -95,4 +99,21 @@ Here I have summarized a table about the available ESB frameworks and libraries,
 | [Apache ServiceMix](http://servicemix.apache.org/) | Integration Platform | Camel, OSGi, Karaf, MQ | 6.1 (2015.11.24.) | Apache 2.0 | moderate | none | good | good |
 | [Apache Camel](http://camel.apache.org/index.html) | Integration Library | - | 2.16.2 (2016.01.22.) | Apache 2.0 | superb | none | superb | great |
 
-Remarks: WSO2
+Remarks: 
+* We haven't considered [WSO2 ESB](http://wso2.com/products/enterprise-service-bus/), simply because we didn't know/hear about this platform at the time of the research, but definitely worth a look!
+* The options in JBoss Enterprise Application Platform are continously growing, the newest member in this family is the Fabric8, an open source Integration Platform, which was designed to work in the cloud. It has very interesting features as well, check it out [here](http://fabric8.io/#/welcome)
+
+## Our decision and summary
+
+In the end we have decided to go with Apache Camel, building a custom ESB solution "from the ground up", due to the following reasons:
+* we didn't have much budget so any commercial or subscription-based solution was not an option
+* Apache Camel is a very simple tool which easily integrated in almost any application 
+* Apache Camel has a superb integration philosophy & approach and fast learning curve 
+* with small PoCs we could quickly confirm that it can meet to most of our requirements almost out-of the box
+* Apache Camel comes with great functionality for
+** WebServices, MQs, Files, FTP
+** it is based on EIP patterns (aggregation, routing, transformation etc.) 
+** Encryption, Compression
+** Monitoring (JMX)
+* Apache Camel has a great community - at the early, planning stages I asked various, conceptual questions in the Camel forums and I always got fast and exhaustive answers, and sometimes Camel developers answered these themselves - I am still very grateful to you, guys!
+
