@@ -86,5 +86,6 @@ Here I have summarized a table about the available ESB frameworks and libraries,
 
 | Framework / Tool  | Short description | Based on | Latest version | Licencing | Popularity | Support | Community | Learning curve |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| JBoss ESB  | complete ESB solution  | JBoss AS | 4.12 (2013.03.25) | GPL | negligible | none | none | ? |
-| JBoss Fuse  | Integration Platform | OSGi | 6.2.1 (2015.12.07) | ASL (free only for development) | great | great | great | steep |
+| [JBoss ESB](http://jbossesb.jboss.org/)  | complete ESB solution  | JBoss AS | 4.12 (2013.03.25) | GPL | negligible | none | none | ? |
+| JBoss SwitchYard | ESB Framework | Apache Camel | 2.0 (2015.05.29) | Apache 2.0 (not sure if free for production) | moderate | great (JBoss) | moderate | ? |
+| JBoss Fuse  | Integration Platform | OSGi | 6.2.1 (2015.12.07) | ASL (free only for development) | great (JBoss) | great | great | steep |
