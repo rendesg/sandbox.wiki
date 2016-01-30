@@ -91,3 +91,6 @@ Here I have summarized a table about the available ESB frameworks and libraries,
 | [JBoss Fuse](http://www.jboss.org/products/fuse/overview/)  | Integration Platform | OSGi | 6.2.1 (2015.12.07) | ASL (subscription needed) | great (JBoss) | great | great | steep |
 | [Mule ESB](https://www.mulesoft.com/platform/soa/mule-esb-open-source-esb) | Integration Platform | - | 3.7 (2015.07.01.) | CPAL (subscription needed)  | moderate | great (MuleSoft) |  moderate | ? |
 | [Spring Integration](http://projects.spring.io/spring-integration/) | ESB Framework | Spring FW | 4.2.4 (2015.12.17.) | Apache 2.0 | great | good (Pivotal) | great | good |
+| [Apache Synapse](http://synapse.apache.org/) | ESB Framework | - | 2.1 (2012.01.06.) | Apache 2.0 | negligible | none | moderate (WSO2) | ? |
+
+Remarks: WSO2
