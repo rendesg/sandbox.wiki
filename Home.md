@@ -84,7 +84,7 @@ This solution is still under active development and has quite a good community, 
 
 Here I have summarized a table about the available ESB frameworks and libraries, as of XXX
 
-| First Header  | Second Header |
-| ------------- | ------------- |
+| Framework / Tool  | Short description |
+| ------------- | ------------- | 
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
