@@ -12,7 +12,7 @@ One of my recent projects was to create an ESB solution with the following requi
 - it should support automatic tests
 - it should have an active, future-proof technology with active community
 - the ESB would mostly handle synchronous/asynchronous request-response patterns
-- the ESB should support WebService and file transport
+- the ESB should support WebService and file transport, encryption, compression etc.
 - the ESB should be highly customizeable (see a bit later)   
 
 Well, that's a lot to consider. 
@@ -84,6 +84,7 @@ This solution is still under active development and has quite a good community, 
 
 Here I have summarized a table about the available ESB frameworks and libraries, as of XXX
 
-| Name | Type | URL | Based on | Latest version | Commercial / Free | Community |
-|--|--|--|--|--|--|--|
-| JBoss ESB | ESB | http://jbossesb.jboss.org/ | JBoss AS | 4.12 (2013.03.25) | Free | none |
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
