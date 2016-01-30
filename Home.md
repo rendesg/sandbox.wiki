@@ -21,7 +21,7 @@ Well, that's a lot to consider.
 
 First of all I had to decide, on which (open source) framework/tool should I build an entire, easily customizeable ESB solution? Let's see, what kind of options we have here.
 
-Here we should clarify, that ESB is quite a broad-range term which could mean a small integration library as well as a StarDestroyer class integration suite as well. I think this article covers these differences and further points to consider quite well:
+Here we should clarify, that ESB is quite a broad-range term which could mean a small integration library as well as a StarDestroyer class integration platform as well. I think this article covers these differences and further points to consider quite well:
 http://www.infoq.com/articles/ESB-Integration 
 
 Below you can find what I have learned from the available ESB options. Of course these are not based on first-hand experiences, so please feel free to correct these descriptions in any way.
@@ -93,6 +93,6 @@ Here I have summarized a table about the available ESB frameworks and libraries,
 | [Spring Integration](http://projects.spring.io/spring-integration/) | ESB Framework | Spring FW | 4.2.4 (2015.12.17.) | Apache 2.0 | great | good (Pivotal) | great | good |
 | [Apache Synapse](http://synapse.apache.org/) | ESB Framework | - | 2.1 (2012.01.06.) | Apache 2.0 | negligible | none | moderate (WSO2) | ? |
 | [Apache ServiceMix](http://servicemix.apache.org/) | Integration Platform | Camel, OSGi, Karaf, MQ | 6.1 (2015.11.24.) | Apache 2.0 | moderate | none | good | good |
-| 
+| [Apache Camel](http://camel.apache.org/index.html) | Integration Library | - | 2.16.2 (2016.01.22.) | Apache 2.0 | superb | none | superb | great |
 
 Remarks: WSO2
