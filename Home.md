@@ -88,4 +88,5 @@ Here I have summarized a table about the available ESB frameworks and libraries,
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | [JBoss ESB](http://jbossesb.jboss.org/)  | complete ESB solution  | JBoss AS | 4.12 (2013.03.25) | GPL | negligible | none | none | ? |
 | JBoss SwitchYard | ESB Framework | Apache Camel | 2.0 (2015.05.29) | Apache 2.0 (not sure if free for production) | moderate | great (JBoss) | moderate | ? |
-| JBoss Fuse  | Integration Platform | OSGi | 6.2.1 (2015.12.07) | ASL (free only for development) | great (JBoss) | great | great | steep |
+| JBoss Fuse  | Integration Platform | OSGi | 6.2.1 (2015.12.07) | ASL (subscription needed) | great (JBoss) | great | great | steep |
+| Mule ESB | ESB Framework | - | 3.7 (2015.07.01.) | CPAL (subscription needed)  | moderate | great (MuleSoft) |  moderate | ? |
