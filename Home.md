@@ -85,5 +85,5 @@ This solution is still under active development and has quite a good community, 
 Here I have summarized a table about the available ESB frameworks and libraries, as of 30th January 2016.
 
 | Framework / Tool  | Short description | Based on | Latest version | Licencing | Popularity | Support | Community | Learning curve |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| JBoss ESB  | complete ESB solution  | JBoss AS | 4.12 (2013.03.25) | GPL | negligible | none | none | moderate | ? |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| JBoss ESB  | complete ESB solution  | JBoss AS | 4.12 (2013.03.25) | GPL | negligible | none | none | ? |
