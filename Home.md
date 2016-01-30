@@ -105,15 +105,18 @@ Remarks:
 
 ## Our decision and summary
 
-In the end we have decided to go with Apache Camel, building a custom ESB solution "from the ground up", due to the following reasons:
+In the end we have decided to go with _Apache Camel_, building a custom ESB solution "from the ground up", due to the following reasons:
 * we didn't have much budget so any commercial or subscription-based solution was not an option
 * Apache Camel is a very simple tool which easily integrated in almost any application 
 * Apache Camel has a superb integration philosophy & approach and fast learning curve 
 * with small PoCs we could quickly confirm that it can meet to most of our requirements almost out-of the box
 * Apache Camel comes with great functionality for
-** WebServices, MQs, Files, FTP
-** it is based on EIP patterns (aggregation, routing, transformation etc.) 
-** Encryption, Compression
-** Monitoring (JMX)
+  * WebServices, MQs, Files, FTP
+  * it is based on EIP patterns (aggregation, routing, transformation etc.) 
+  * Encryption, Compression
+  * Monitoring (JMX)
 * Apache Camel has a great community - at the early, planning stages I asked various, conceptual questions in the Camel forums and I always got fast and exhaustive answers, and sometimes Camel developers answered these themselves - I am still very grateful to you, guys!
 
+_Please note_ that as usually, in this area there isn't a silver bullet neither. Always assess the requirements to your needs and choose the right Tool/ESB solution for your custom needs.
+
+In the next section, we'll continue how we created a custom ESB solution based on open source tools like Camel.
