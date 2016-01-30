@@ -82,9 +82,9 @@ This solution is still under active development and has quite a good community, 
 
 ### Summary
 
-Here I have summarized a table about the available ESB frameworks and libraries, as of XXX
+Here I have summarized a table about the available ESB frameworks and libraries, as of 30th January 2016.
 
-| Framework / Tool  | Short description |
-| ------------- | ------------- | 
-| Content Cell  | Content Cell  |
+| Framework / Tool  | Short description | Latest version | Licencing | Prevalence | Support | Community | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+| JBoss ESB  | complete ESB solution  | 4.12 (2013.03.25) | GPL | negligible | none | none |
 | Content Cell  | Content Cell  |
